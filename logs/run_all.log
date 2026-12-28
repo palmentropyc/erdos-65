@@ -1,0 +1,33 @@
+ok    test_pairs: tables 199473 (least ratio B 1.0001) pairs 4861505 class bounds 14489 largest probability/bound 1.0000 failures 0
+ok    test_large: sets 8120 steps 2111200 largest m_h/F_h 1.0000; sets with all lengths <= 261: 8120, largest min sum/eps 0.0760; failures 0
+ok    test_two: graphs 217535 one-end tests 2089395 (largest ratio 0.4041) two-end tests 2089395 (largest ratio 0.7907) failures 0
+ok    test_tag: circumference tests 1492595 (longer than a: 435584, closure proper: 418134, with undecided lengths: 995273, given up: 0)  density tests 366 (closest proved 1.0000 of 245)  tag tests 104576 (largest ratio one end 0.5000 two ends 0.0000)  failures 0
+ok    test_tree: sets of lengths 14063902: tag leaves 1111664, walk leaves 12952238, leaves with a block 548723, over budget 0, largest payment/(3-z) 1.0000, failures 0
+ok    controls: ok    density 778 5 6 8 9: proved
+ok    a5: ACCEPTED G 5 branches 383 splits 166 tag 550 walk 0 over budget 0 density lists 41 least walk slack 9.00e+00 time 0.0
+ok    b5: ACCEPTED G 5 branches 549 tag 550 walk 0 over budget 0 density lists 41 least walk slack 9.00e0
+ok    a7: ACCEPTED G 7 branches 14010 splits 3574 tag 15989 walk 1596 over budget 0 density lists 3444 least walk slack 2.05e-03 time 14.3
+ok    b7: ACCEPTED G 7 branches 17584 tag 15989 walk 1596 over budget 0 density lists 3444 least walk slack 3.13e-6
+ok    a9: ACCEPTED G 9 branches 18639 splits 4614 tag 18721 walk 4533 over budget 0 density lists 8549 least walk slack 2.01e-03 time 32.3
+ok    b9: ACCEPTED G 9 branches 23253 tag 18721 walk 4533 over budget 0 density lists 8549 least walk slack 1.58e-6
+ok    a11: ACCEPTED G 11 branches 11398 splits 2282 tag 8025 walk 5656 over budget 0 density lists 4531 least walk slack 2.00e-03 time 61.6
+ok    b11: ACCEPTED G 11 branches 13680 tag 8025 walk 5656 over budget 0 density lists 4531 least walk slack 3.91e-7
+ok    a13: ACCEPTED G 13 branches 2932 splits 624 tag 1527 walk 2030 over budget 0 density lists 1019 least walk slack 2.04e-03 time 11.6
+ok    b13: ACCEPTED G 13 branches 3556 tag 1527 walk 2030 over budget 0 density lists 1019 least walk slack 2.04e-6
+ok    a14: ACCEPTED G 14 branches 54203 splits 9035 tag 21946 walk 41293 over budget 0 density lists 16840 least walk slack 2.00e-03 time 422.2
+ok    b14: ACCEPTED G 14 branches 63238 tag 21946 walk 41293 over budget 0 density lists 16840 least walk slack 2.36e-7
+ok    a15: ACCEPTED G 15 branches 1026 splits 165 tag 406 walk 786 over budget 0 density lists 229 least walk slack 2.08e-03 time 2.4
+ok    b15: ACCEPTED G 15 branches 1191 tag 406 walk 786 over budget 0 density lists 229 least walk slack 5.56e-6
+ok    a16: ACCEPTED G 16 branches 4451 splits 920 tag 1634 walk 3738 over budget 0 density lists 1410 least walk slack 2.00e-03 time 21.1
+ok    b16: ACCEPTED G 16 branches 5371 tag 1634 walk 3738 over budget 0 density lists 1410 least walk slack 1.18e-5
+ok    a17: ACCEPTED G 17 branches 195 splits 14 tag 32 walk 178 over budget 0 density lists 17 least walk slack 4.87e-03 time 0.5
+ok    b17: ACCEPTED G 17 branches 209 tag 32 walk 178 over budget 0 density lists 17 least walk slack 4.19e-3
+ok    a18: ACCEPTED G 18 branches 748 splits 95 tag 176 walk 668 over budget 0 density lists 143 least walk slack 2.13e-03 time 1.9
+ok    b18: ACCEPTED G 18 branches 843 tag 176 walk 668 over budget 0 density lists 143 least walk slack 3.59e-4
+ok    a19: ACCEPTED G 19 branches 22 splits 0 tag 0 walk 23 over budget 0 density lists 0 least walk slack 2.44e-02 time 0.1
+ok    b19: ACCEPTED G 19 branches 22 tag 0 walk 23 over budget 0 density lists 0 least walk slack 2.77e-2
+ok    a20: ACCEPTED G 20 branches 91 splits 0 tag 0 walk 92 over budget 0 density lists 0 least walk slack 2.00e-02 time 0.3
+ok    b20: ACCEPTED G 20 branches 91 tag 0 walk 92 over budget 0 density lists 0 least walk slack 5.03e-2
+ok    a21: ACCEPTED A 21 branches 0 splits 0 tag 0 walk 1 over budget 0 density lists 0 least walk slack 8.08e-02 time 0.0
+ok    b21: ACCEPTED A 21 branches 0 tag 0 walk 1 over budget 0 density lists 0 least walk slack 8.03e-2
+ALL CHECKS PASSED (full)
