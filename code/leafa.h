@@ -175,7 +175,8 @@ static int run(const vector<int>&P,int b,long LIM,size_t MAXS){maxP=P.back();if(
     {vector<int>cand(C.size());for(size_t i=0;i<C.size();i++)cand[i]=i;Acc e;e.v=0;rec(rec,e,cand,0,-1,0);if(bad)return bad;}
     vector<State>A;for(auto&x:R){State q{x.first.first,x.first.second,x.second};q.m=sig(q);bool d=false;for(auto&y:T)if(y.t.v>=q.v&&subs(y.t,q)){d=true;break;}if(!d){if(q.s.empty())return 1;A.push_back(q);}}
     if(full&&A.empty())return 0;
-    sort(A.begin(),A.end(),[](const State&a,const State&b){return a.v>b.v||(a.v==b.v&&a.s.size()+a.p.size()<b.s.size()+b.p.size());});
+    // a complete order: with ties the result would depend on the sort of the C++ library, and so would the number of states
+    sort(A.begin(),A.end(),[](const State&a,const State&b){if(a.v!=b.v)return a.v>b.v;size_t x=a.s.size()+a.p.size(),y=b.s.size()+b.p.size();if(x!=y)return x<y;return a.s!=b.s?a.s<b.s:a.p<b.p;});
     vector<State>K;for(auto&x:A){bool d=false;for(auto&y:K)if(subs(y,x)){d=true;break;}if(!d)K.push_back(x);}
     vector<Ent>U;for(auto&x:T){bool d=false;for(auto&y:K)if(y.v>=x.t.v&&subs(y,x.t)){d=true;break;}if(!d){U.push_back(std::move(x));U.back().fresh=0;}}
     for(auto&x:K)U.push_back({x,shift(x),1});if(U.size()>MAXS)return 2;T=std::move(U);}

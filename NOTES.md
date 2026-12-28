@@ -65,3 +65,7 @@
 * Known gaps in the controls: three controls ("open leaf", "last branch left out", "a range replaced by its first length") are rejected only because of the format; there are no controls with damaged parameters of a walk leaf, and none for the density computation of the C++ program.
 * `attTest` in `code/leafa.h` follows the same steps as `cross` in Psykovsky's Harmonic65.cs (Apache-2.0). It was written from the text of Section 4.1 of the paper, before the source of `cross` was opened; only the credit was added to the file after the review (a comment, no change of the program).
 * Changes made after the review: neutral wording for the credits to Psykovsky's paper; the first item of Section 7 of `PROOF.md` now says that we do not know whether the method is sufficient for girths 8, 10 and 12.
+
+## Change after the first commit
+
+On Linux the C++ checker came close to its own limit for density claims (9 943 of 10 000 states), because one sort left the order of equal elements to the C++ library. That sort now has a complete order, and the limits are 60 000 states and 30 000 000 steps. The limits only decide when the program gives up; they do not affect whether an acceptance is correct. The files in logs/ are from the version before this change. The corrected C++ program accepted all 13 certificates on Linux (g++ 12.2) with the same numbers of leaves.

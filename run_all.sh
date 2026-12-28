@@ -1,7 +1,7 @@
 #!/bin/sh
 # Compiles the programs, runs the tests on graphs, the controls, and both checkers on all certificates.
 # usage: sh run_all.sh [quick]     quick: shorter tests, the controls, and only the certificates for girth 5 and >= 15
-# Needs a C++17 compiler (CXX, default c++), rustc, xz, perl. LIMIT = seconds per program run (default 7200).
+# Needs a C++17 compiler (CXX, default c++), rustc 1.86 or newer, xz, perl. LIMIT = seconds per program run (default 7200).
 # Non-zero exit status if anything fails.
 cd "$(dirname "$0")" || exit 1
 CXX=${CXX:-c++}; LIMIT=${LIMIT:-7200}; MODE=${1:-full}; case "$MODE" in full) T=60; S=100;; quick) T=10; S=10;; *) echo "usage: run_all.sh [quick]"; exit 2;; esac

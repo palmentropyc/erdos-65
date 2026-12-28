@@ -10,7 +10,7 @@ s(G) is the sum of 1/ℓ over the different cycle lengths ℓ of G. The question
 * `cert/`: one certificate (a binary tree of possible sets of cycle lengths) for each of the girths 5, 7, 9, 11, 13, …, 20 and one for all girths ≥ 21.
 * `code/check_a.cpp`, `code/leafa.h`: first checker (C++). `code/checkb/main.rs`: second checker (Rust), written separately. `code/search.cpp`: the search, not needed for the proof.
 * `tests/`: tests of the inequalities of the proof on graphs and on explicit sets of cycle lengths, a test of the logic of the trees, and controls with damaged certificates.
-* `run_all.sh`: runs everything (about 41 minutes); `sh run_all.sh quick` takes about 3 minutes. Needs a C++17 compiler, rustc, xz and perl. Non-zero exit status if something fails. `logs/`: output of the last complete run.
+* `run_all.sh`: runs everything (about 41 minutes); `sh run_all.sh quick` takes about 3 minutes. Needs a C++17 compiler, rustc 1.86 or newer (tested with 1.101; the 1.63 of Debian 12 is too old), xz and perl. Non-zero exit status if something fails. `logs/`: output of the last complete run.
 * `NOTES.md`: sources, searches, attempts, doubts, review before publication.
 
 **Credit.** The methods are largely those of Psykovsky; see `PROOF.md`. The function `attTest` in `code/leafa.h` and the corresponding part of `code/checkb/main.rs` implement the test for girth 12 that is described in Section 4.1 of that paper (© 2026 Vasily Psykovsky, paper CC BY 4.0, programs of the supplement Apache-2.0). They were written from the text of the paper; no code was copied.
